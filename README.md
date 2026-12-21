@@ -4,7 +4,7 @@ Transistor-level design, layout and post-layout verification of three high-speed
 a **multi-output frequency divider**, an **output buffer with ESD protection**, and a **16-bit clock counter**.
 
 > Final B.Sc. project (No. 3258), Tel Aviv University in collaboration with **Intel**, 2025. Team of 2.
-> Designed in a **TSMC 28nm** process with **Synopsys** tools.
+> Designed in a **TSMC 28nm** process with **Cadence Virtuoso**.
 > 🔒 The design is under NDA, so this repository is a **text summary only**. No schematics, layouts, PDK data or design files are included.
 
 ## 🧩 Where the blocks sit in the DPLL
